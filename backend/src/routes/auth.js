@@ -70,7 +70,7 @@ router.post("/login", async (req, res) => {
       const valid = await bcrypt.compare(password, student.passwordHash);
       if (!valid) return res.status(401).json({ message: "รหัสผ่านไม่ถูกต้อง" });
 
-      const token = signToken({ id: student.id, role: "STUDENT", name: student.name });
+      const token = signToken({ id: student.id, role: "STUDENT", name: student.name, class: student.class });
       return res.json({
         token,
         user: { id: student.id, name: student.name, role: "STUDENT", class: student.class },

@@ -68,6 +68,8 @@ model Assignment {
   title       String
   description String?
   dueDate     DateTime
+  class       String?
+  points      Int?
   createdBy   String
   createdAt   DateTime @default(now())
 }
