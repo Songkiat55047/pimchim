@@ -108,7 +108,6 @@ const translations = {
     totalScore: { th: "แต้มรวมทั้งหมด", en: "Total points" },
     announcements: { th: "ประกาศ", en: "Announcements" },
     assignments: { th: "งานมอบหมาย", en: "Assignments" },
-    topScore: { th: "คะแนนสูงสุด", en: "Top score" },
   },
 
   teacherProfile: {
@@ -256,6 +255,12 @@ const translations = {
     descLabel: { th: "รายละเอียด (ไม่บังคับ)", en: "Description (optional)" },
     descPlaceholder: { th: "รายละเอียด...", en: "Details..." },
     dueDateLabel: { th: "กำหนดส่ง", en: "Due date" },
+    classLabel: { th: "ห้องเรียน (เว้นว่าง = ทุกห้อง)", en: "Class (blank = all classes)" },
+    classPlaceholder: { th: "เช่น ม.5/1", en: "e.g. 11/1" },
+    pointsLabel: { th: "คะแนน (ไม่บังคับ, สูงสุด 100)", en: "Points (optional, max 100)" },
+    pointsPlaceholder: { th: "เช่น 50", en: "e.g. 50" },
+    pointsMax: { th: "คะแนนต้องไม่เกิน 100", en: "Points cannot exceed 100" },
+    pointsBadge: { th: "{n} คะแนน", en: "{n} pts" },
   },
 
   leaderboard: {
